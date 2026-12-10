@@ -1,3 +1,3 @@
-WIB: Thursday, 10 December 2026 08.18.16 UTC
-WITA: Thursday, 10 December 2026 09.18.16 UTC
-WIT: Thursday, 10 December 2026 10.18.16 UTC
+WIB: Thursday, 10 December 2026 23.28.09 UTC
+WITA: Friday, 11 December 2026 00.28.09 UTC
+WIT: Friday, 11 December 2026 01.28.09 UTC
